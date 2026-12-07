@@ -1,14 +1,7 @@
-<h1 align="center">rockslol</h1>
-
-<p align="center">i make games, tools and discord bots.</p>
-
 <p align="center">
-  <img src="assets/stack.svg" alt="Python, Luau, Kotlin, Tauri, Electron, discord.py" />
-</p>
-
-<p align="center">
-  <a href="https://haunted.wtf"><img src="assets/haunted.svg" width="400" alt="haunted" /></a>
-  <a href="https://github.com/rockslol?tab=repositories"><img src="assets/wavelog.svg" width="400" alt="Wavelog" /></a>
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31q7stxzwawy36r26srs2wrjunnq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark" alt="spotify-github-profile" />
+  </a>
 </p>
 
 <p align="center">
